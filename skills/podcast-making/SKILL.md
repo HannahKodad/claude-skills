@@ -10,17 +10,19 @@ A guide for making a podcast episode from idea to published file. It works for s
 ## 1. Ground rules
 
 1. Start by asking: what is the podcast for (learning project, work, hobby), which phase is the user in, and what they want to begin with. Do not run through all phases on your own.
-2. Learning mode: if the podcast is a school or course task, work WITH the user, not instead of them. Explain first, answer questions, let the user decide and do each step. Warn immediately about a dead end (editing in MP3, recording too loud, music without rights).
-3. Production mode: if the user just wants the result, go faster, but still confirm each phase before moving on.
-4. Write scripts and show notes in the language of the podcast and at the speaker's own language level, in spoken style.
-5. Never delete recordings or takes. Move anything unwanted to a separate folder and let the user delete it.
-6. Always lower the volume before playing test tones or a new export, especially with headphones.
-7. Publishing is public: always ask before publishing, and let the user click Publish if they prefer.
+2. Requirements first: ask whether an assignment, client or platform sets requirements (length, file format, bitrate, mono or stereo, deadline, what to hand in). Read them before planning and follow them: they override every default in this skill. Warn early if the script or the recording will not meet them (e.g. the script is longer than the allowed length).
+3. Learning mode: if the podcast is a school or course task, work WITH the user, not instead of them. Explain first, answer questions, let the user decide and do each step. Warn immediately about a dead end (editing in MP3, recording too loud, music without rights).
+4. Production mode: if the user just wants the result, go faster, but still confirm each phase before moving on.
+5. Write scripts and show notes in the language of the podcast and at the speaker's own language level, in spoken style.
+6. Never delete recordings or takes. Move anything unwanted to a separate folder and let the user delete it.
+7. Always lower the volume before playing test tones or a new export, especially with headphones.
+8. Publishing is public: always ask before publishing, and let the user click Publish if they prefer.
 
 ## 2. Phases
 
 ### 2.1 Plan
-- Topic, goal, target listener, length, format (solo, interview, conversation).
+- Requirements (see 1.2): allowed length, file format, bitrate, mono or stereo, deadline, what to hand in.
+- Topic, goal, target listener, length, format (solo, interview, conversation). Check the planned length against the requirements.
 - Roles: who hosts, who brings which part. With several speakers, agree on the same technical settings before anyone records (see 3).
 - Show name, episode name, season and episode number.
 
@@ -52,8 +54,9 @@ Examples use Audacity; the principles apply to any audio editor.
 - Good practice: credit artist, track and source in the show notes even when not required, and save the track page link and a screenshot of the license as proof of rights.
 
 ### 2.6 Export MP3
-Export is the LAST step, from the lossless project. Audacity settings:
-- Channels: Mono for speech. If both channels are identical, mix down to mono first for better quality at the same bitrate.
+Export is the LAST step, from the lossless project.
+If the requirements set format, bitrate or channels, use exactly those (e.g. MP3, 128 kbps, stereo, Constant). The settings below are defaults for when nothing is required. Audacity settings:
+- Channels: Mono for speech, unless stereo is required. If both channels are identical and mono is allowed, mix down to mono first for better quality at the same bitrate.
 - Sample rate: the same as the project.
 - Bit rate mode: Constant (CBR). Suits streaming and gives a predictable file size.
 - Quality: 96 kbps mono (excellent speech) or 64 kbps mono (smaller file). If stereo music matters: 128 kbps CBR (reasonable) or 192 kbps CBR (very good).
@@ -71,6 +74,7 @@ Load the export in a file checker (Ljudlabbet part 5, see 4) and go through:
 6. Peak level: a few dB below 0 dBFS.
 7. Clipping: any clipping marker means fix it in the project and export again.
 8. Loudness over time: no big jumps between parts or voices.
+9. Requirements: length, format, bitrate and channels match what the assignment, client or platform asks for.
 Save the result (screenshot or copied text). After each change, export and test again.
 
 ### 2.8 Publish
@@ -84,7 +88,7 @@ Example, Spotify for Creators:
 Other hosts work similarly; check their current help pages for formats and loudness targets.
 
 ### 2.9 Report (school or course projects)
-Offer a short report: purpose, process, technical choices with reasons (sample rate, mono, bitrate, LUFS), rights for music, the file test result, reflection. Follow the format the school or course requires.
+Offer a short report: purpose, process, technical choices with reasons (sample rate, channels, bitrate, LUFS), rights for music, the file test result, reflection. Follow the format the school or course requires.
 
 ## 3. Technical reference
 
@@ -92,8 +96,8 @@ Offer a short report: purpose, process, technical choices with reasons (sample r
 |---|---|---|
 | Sample rate | 44.1 kHz (audio only) or 48 kHz (with video); ONE rate everywhere | Both cover hearing to 20 kHz (Nyquist: max frequency < rate / 2). 8 kHz = telephone, too flat. 96 kHz = double size, no audible gain |
 | Bit depth | 24-bit for recording, 16-bit enough for playback | About 6 dB dynamic range per bit (16-bit 96 dB, 24-bit 144 dB) |
-| Channels | Mono for speech | Speech in mono needs about half the bitrate of stereo |
-| Bitrate | 64-96 kbps CBR mono | Common for podcasts; music in stereo 128-256 kbps |
+| Channels | Mono for speech, unless the requirements say stereo | Speech in mono needs about half the bitrate of stereo |
+| Bitrate | 64-96 kbps CBR mono, unless the requirements say otherwise | Common for podcasts; stereo 128 kbps CBR (reasonable) or 192 kbps CBR (very good) |
 | Speech peaks | -12 to -6 dBFS | Headroom |
 | Ceiling | below -1 dBFS | No clipping |
 | Loudness | -14 LUFS Spotify, -16 LUFS Apple | Platforms normalise anyway; check each platform |
