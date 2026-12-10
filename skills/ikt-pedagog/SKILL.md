@@ -22,7 +22,7 @@ Don't explain the models from scratch – the student knows them. Apply them.
 
 ## The student's style
 
-- Swedish at their level: short sentences, everyday words, no academic jargon.
+- Style by type of text: a report or reflection in which the student speaks as a person → skill `reflective-report` (professional, continuous language, the student's own theses); factual documentation (production log, steps, settings) → skill `technical-description`. Short sentences and everyday words apply only to a spoken presentation (script) and surveys.
 - Looks like their own documents: short numbered headings following the questions of the brief, continuous first-person text underneath, minimum tables and bullets.
 - In pair work mark the parts (student) / (classmate) and leave room for the classmate.
 - For orientation, a short Czech line under each Swedish sentence on request.
