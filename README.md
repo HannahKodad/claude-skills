@@ -17,6 +17,8 @@ I help individuals and small businesses use AI safely: data management, automati
 | `skills/podcast-making/` | Making a podcast episode from idea to published file: plan, script, recording, editing, music rights, MP3 export, file test and publishing. Learning mode (work **with** the learner) or production mode. Reference values for sample rate, bitrate and loudness (LUFS). |
 | `skills/czech-diacritics/` | For anyone who types Czech on a non-Czech keyboard: Claude always adds missing diacritics and fixes typos, grammar and whitespace, silently, without changing the author's wording or translating names. |
 | `skills/ikt-pedagog/` | School assignments in ICT pedagogy and the frameworks RAT, PICRAT, SAMR and TPACK. |
+| `skills/reflective-report/` | Writing a personal report or reflection (visit, interview, book) in a professional style: structure from the brief, prose instead of Q&A lists, the author's own thesis, tact towards institutions, length check before saving. |
+| `skills/technical-description/` | Factual documentation of work (e.g. a production log): tables for facts, numbered steps "what → with what → why → result", exact values and interface names, sources, licences and concrete AI use. |
 | `templates/TEMPLATE.md` | Template for specifying an AI agent: purpose, scope, access, approval points, tests, metrics and version history. |
 | `agents/agent-builder.md` | Example specification: the agent that designs, versions and reviews all other agents (anonymised). |
 
